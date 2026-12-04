@@ -2,7 +2,7 @@ import json
 import random
 from pathlib import Path
 
-FILE = Path("vocabulary.jso")
+FILE = Path("vocabulary.json")
 
 def load_words():
     if FILE.exists():
